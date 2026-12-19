@@ -299,15 +299,13 @@ export default function App() {
                 <label className="block text-xs font-semibold text-gray-500 uppercase mb-1">Alamat Masjid</label>
                 <textarea required name="alamat_masjid" value={formData.alamat_masjid} onChange={handleInputChange} className="w-full bg-gray-50 border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-blue-500" rows="2" />
               </div>
-              <div className="grid grid-cols-2 gap-2">
-                <div>
-                  <label className="block text-xs font-semibold text-gray-500 uppercase mb-1">Nama Takmir</label>
-                  <input required type="text" name="nama_takmir" value={formData.nama_takmir} onChange={handleInputChange} className="w-full bg-gray-50 border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-blue-500" />
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-gray-500 uppercase mb-1">No WA Takmir (628...)</label>
-                  <input required type="text" name="no_wa_takmir" value={formData.no_wa_takmir} onChange={handleInputChange} placeholder="6281234..." className="w-full bg-gray-50 border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-blue-500" />
-                </div>
+              <div>
+                <label className="block text-xs font-semibold text-gray-500 uppercase mb-1">Nama Takmir</label>
+                <input required type="text" name="nama_takmir" value={formData.nama_takmir} onChange={handleInputChange} className="w-full bg-gray-50 border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-blue-500" />
+              </div>
+              <div>
+                <label className="block text-xs font-semibold text-gray-500 uppercase mb-1">No WA Takmir (628...)</label>
+                <input required type="text" name="no_wa_takmir" value={formData.no_wa_takmir} onChange={handleInputChange} placeholder="6281234..." className="w-full bg-gray-50 border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-blue-500" />
               </div>
               <div>
                 <label className="block text-xs font-semibold text-gray-500 uppercase mb-1">Tanggal Dibersihkan</label>
